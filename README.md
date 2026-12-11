@@ -197,6 +197,6 @@ Install the official **Code0** extension in VS Code (`https://marketplace.visual
 
 ## 15. Author
 
-- **Name**: _Add your name_
-- **GitHub**: _Add your GitHub profile URL_
+- **Name**: Shaik Dilshan Irfan
+- **GitHub**: https://github.com/ShaikDilshanIrfan/Career-Track.git
 - **Assessment**: Frigga Cloud Labs – Software Developer Intern Technical Assessment
