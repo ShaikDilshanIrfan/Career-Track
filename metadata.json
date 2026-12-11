@@ -1,0 +1,6 @@
+{
+  "name": "CareerTrack – Job Application Tracker",
+  "description": "Track your job applications, monitor recruitment progress, and manage career goals from one centralized dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
